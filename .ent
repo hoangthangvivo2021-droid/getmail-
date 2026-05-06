@@ -1,0 +1,5 @@
+# Tạo file .env (copy từ mẫu)
+cp .env.example .env
+
+# Mở .env và điền token thật vào
+DISCORD_TOKEN=MTUwMTQ0MzE3MjMyNzM2MjYwMQ.G2FL5_.DKdc0RsvTqXz2fqdJU5J4GpsW3KF82uYKbzOdg
